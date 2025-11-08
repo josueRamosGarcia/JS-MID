@@ -1,0 +1,3 @@
+Window
+- Hereda de EventTarget
+- open()
